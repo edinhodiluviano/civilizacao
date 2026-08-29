@@ -8,13 +8,8 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "bokeh>=3.10.0",
+    "holoviews>=1.23.2",
     "jupyter>=1.1.1",
     "p5>=0.9.0",
 ]
-
-[project.scripts]
-civilizacao = "civilizacao:main"
-
-[build-system]
-requires = ["uv_build>=0.12.7,<0.13.0"]
-build-backend = "uv_build"
